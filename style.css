@@ -1,0 +1,118 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      overflow: hidden;
+      background: linear-gradient(135deg, #ffd6e8, #ffb3d9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    /* Falling hearts */
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hearts span {
+      position: absolute;
+      top: -10%;
+      font-size: 22px;
+      color: #ff2d75;
+      animation: fall linear infinite;
+      text-shadow: 0 0 5px #ff2d75, 0 0 15px #ff69b4;
+    }
+
+    .hearts span:nth-child(1) { left: 10%; animation-duration: 10s; }
+    .hearts span:nth-child(2) { left: 25%; animation-duration: 12s; font-size: 16px; }
+    .hearts span:nth-child(3) { left: 40%; animation-duration: 9s; }
+    .hearts span:nth-child(4) { left: 55%; animation-duration: 14s; }
+    .hearts span:nth-child(5) { left: 70%; animation-duration: 11s; }
+    .hearts span:nth-child(6) { left: 85%; animation-duration: 15s; }
+
+    @keyframes fall {
+      0% { transform: translateY(0); opacity: 0; }
+      10% { opacity: 1; }
+      100% { transform: translateY(120vh); opacity: 0; }
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      animation: fadeIn 1.5s ease;
+    }
+
+    .title {
+      color: #e60073;
+      margin-bottom: 20px;
+    }
+
+    .image-box {
+      overflow: hidden;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+
+    .image-box img {
+      width: 100%;
+      transition: transform 0.6s ease;
+    }
+
+    .image-box:hover img {
+      transform: scale(1.08);
+    }
+
+    .quote {
+      font-size: 16px;
+      color: #444;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .love-btn {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .yes {
+      background: #ff2d75;
+      color: white;
+    }
+
+    .no {
+      background: #ddd;
+      position: relative;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You My Love ❤️</title>
+      <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffb3d9, #ffd6e8);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* ❤️ Falling hearts background */
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hearts span {
+      position: absolute;
+      top: -10%;
+      font-size: 22px;
+      color: #ff2d75;
+      animation: fall linear infinite;
+      text-shadow: 0 0 5px #ff2d75, 0 0 15px #ff69b4;
+      opacity: 0.8;
+    }
+
+    .hearts span:nth-child(1) { left: 10%; animation-duration: 10s; }
+    .hearts span:nth-child(2) { left: 25%; animation-duration: 12s; font-size: 16px; }
+    .hearts span:nth-child(3) { left: 40%; animation-duration: 9s; }
+    .hearts span:nth-child(4) { left: 55%; animation-duration: 14s; }
+    .hearts span:nth-child(5) { left: 70%; animation-duration: 11s; }
+    .hearts span:nth-child(6) { left: 85%; animation-duration: 15s; }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(120vh) scale(1.3);
+        opacity: 0;
+      }
+    }
+
+    /* 💌 Thank you card */
+    .card {
+      position: relative;
+      z-index: 2;
+      background: white;
+      padding: 40px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      animation: pop 1.2s ease;
+    }
+
+    h1 {
+      color: #e60073;
+      margin-bottom: 20px;
+    }
+
+    img {
+      width: 180px;
+    }
+
+    p {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #555;
+    }
+
+    @keyframes pop {
+      from {
+        transform: scale(0.5);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    </style>
+</head>
+
+<body>
+
+  <!-- ❤️ Falling Hearts -->
+  <div class="hearts">
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+  </div>
+
+  <!-- 💖 Thank You Card -->
+  <div class="card">
+    <h1>Thank You My Love ❤️</h1>
+    <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" alt="Love Gif">
+  </div>
+
+</body>
+</html>
+
